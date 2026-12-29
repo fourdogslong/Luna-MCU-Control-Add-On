@@ -2,7 +2,7 @@
 
 MCU Control connects Mackie Control (MCU) surfaces, extenders, and generic MIDI controllers to Universal Audio LUNA. Use it to mix, navigate, control plug-ins and extensions, and customize what each surface shows and does.
 
-This guide describes version **0.2.361**. Screenshots show the add-on running against a sample session and devices. Your LUNA session, installed plug-ins, and saved assignments determine what appears in the window.
+This guide describes version **0.2.362**. Screenshots show the add-on running against a sample session and devices. Your LUNA session, installed plug-ins, and saved assignments determine what appears in the window.
 
 ## Contents
 
